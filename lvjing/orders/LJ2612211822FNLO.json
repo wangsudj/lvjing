@@ -4,9 +4,9 @@
   "days": 7,
   "price": "3",
   "plan": "7 天",
-  "status": "claimed",
+  "status": "paid",
   "ts": "2026-12-21 18:22:25",
-  "paid_at": "",
+  "paid_at": "2026-12-21 18:25",
   "note": "",
   "claimed_at": "2026-12-21 18:22:28"
 }
