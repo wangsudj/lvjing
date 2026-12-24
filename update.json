@@ -1,12 +1,12 @@
 {
-  "version": "7.33",
-  "size": 51087139,
-  "sha256": "7d60118bdc0d5c914302bc90ffe4a66a79d58b54612bd414e767f158d6aa8226",
+  "version": "7.34",
+  "size": 52765742,
+  "sha256": "cfa61763159a78250a1ea510a75a61c3cce4447f9d03861280f58721506fdffa",
   "parts": [],
-  "url": "https://atomgit.com/wangsudj11111/lvjing/releases/download/lvjing-v7.33/setup_7.33_7d60118b.exe",
+  "url": "https://atomgit.com/wangsudj11111/lvjing/releases/download/lvjing-v7.34/setup_7.34_cfa61763.exe",
   "mirror": "",
   "sources": [
-    "https://atomgit.com/wangsudj11111/lvjing/releases/download/lvjing-v7.33/setup_7.33_7d60118b.exe"
+    "https://atomgit.com/wangsudj11111/lvjing/releases/download/lvjing-v7.34/setup_7.34_cfa61763.exe"
   ],
   "notes": "· 新增：\n· 修复：\n· 优化：\n（发布前请把上面三条改成实际内容，留空会自动跳过）"
 }
