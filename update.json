@@ -1,13 +1,13 @@
 {
   "version": "7.84",
-  "size": 52874333,
-  "sha256": "4278f15e771af898eb04bcca02ab311bd8419907cfc1bac0d5575765d4c29a22",
+  "size": 52866439,
+  "sha256": "be73b7c1c7584ea454ba61a9bc90af5b0ee28c79af9ce7350944d90c0e16acfb",
   "parts": [],
-  "url": "https://atomgit.com/wangsudj11111/lvjing/releases/download/lvjing-v7.84/setup_7.84_4278f15e.exe",
+  "url": "https://atomgit.com/wangsudj11111/lvjing/releases/download/lvjing-v7.84/setup_7.84_be73b7c1.exe",
   "mirror": "",
   "sources": [
-    "https://atomgit.com/wangsudj11111/lvjing/releases/download/lvjing-v7.84/setup_7.84_4278f15e.exe",
-    "https://lvjing-tool.pages.dev/api/dl?v=7.84&f=setup_7.84_4278f15e.exe"
+    "https://atomgit.com/wangsudj11111/lvjing/releases/download/lvjing-v7.84/setup_7.84_be73b7c1.exe",
+    "https://lvjing-tool.pages.dev/api/dl?v=7.84&f=setup_7.84_be73b7c1.exe"
   ],
-  "notes": "· 新增：OBS LUT 导出页面，可将当前 ICC/ICM 滤镜、亮度/对比度与饱和度导出为 .cube 文件，供 OBS「应用 LUT」使用（支持 33³ / 65³，默认 65³）。"
+  "notes": "· 新增：\n· 修复：\n· 优化：\n（发布前请把上面三条改成实际内容，留空会自动跳过）"
 }
