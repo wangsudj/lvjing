@@ -4,9 +4,9 @@
   "days": 30,
   "price": "9.9",
   "plan": "30 天",
-  "status": "claimed",
+  "status": "paid",
   "ts": "2026-12-31 19:09:39",
-  "paid_at": "",
+  "paid_at": "2026-12-31 23:49",
   "note": "",
   "claimed_at": "2026-12-31 19:09:59"
 }
